@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy revision="2" name="apigee-migration-tailor-api-v5">
+    <Basepaths>/apigee-migration-tailor-api-v5</Basepaths>
+    <ConfigurationVersion majorVersion="4" minorVersion="0"/>
+    <CreatedAt>1777918135665</CreatedAt>
+    <CreatedBy>prakat@financialdataexchange.org</CreatedBy>
+    <Description></Description>
+    <DisplayName>apigee-migration-tailor-api-v5</DisplayName>
+    <LastModifiedAt>1777918135665</LastModifiedAt>
+    <LastModifiedBy>prakat@financialdataexchange.org</LastModifiedBy>
+    <ManifestVersion>SHA-512:56f08aac4b3853db2825b7ad6da60327215befe8acf4b74542bd5eb7a45688adc9265ff76d8b9dec841251428acfc51280843b1c5bb8e9a30bd1590c7a356772:eu-west-1</ManifestVersion>
+    <Policies>
+        <Policy>JavaScript.SetTarget</Policy>
+        <Policy>KVM.TargetServer</Policy>
+        <Policy>verify-api-key</Policy>
+    </Policies>
+    <ProxyEndpoints>
+        <ProxyEndpoint>default</ProxyEndpoint>
+    </ProxyEndpoints>
+    <Resources>
+        <Resource>jsc://setTarget.js</Resource>
+    </Resources>
+    <Spec></Spec>
+    <TargetServers/>
+    <TargetEndpoints>
+        <TargetEndpoint>default</TargetEndpoint>
+    </TargetEndpoints>
+</APIProxy>
