@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations async="false" continueOnError="false" enabled="true" name="KVM.TargetServer" mapIdentifier="tailor-kvm-v1">
+    <DisplayName>KVM.TargetServer</DisplayName>
+    <Properties/>
+    <ExclusiveCache>false</ExclusiveCache>
+    <ExpiryTimeInSecs>300</ExpiryTimeInSecs>
+    <!-- Get target URL from KVM -->
+    <Get assignTo="target.url">
+        <Key>
+            <Parameter>target_url</Parameter>
+        </Key>
+    </Get>
+    <Scope>environment</Scope>
+</KeyValueMapOperations>
