@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="JavaScript.SetTarget" version="SHA-512:3fef87eac9155a73a08a13946aea112f7aa5d13179ab39bc08f0ed078771998491ab21fdef1f1618a71dd8802ad2433bc0a6558fb17bd03b723bdae7d056400b"/>
+        <VersionInfo resourceName="KVM.TargetServer" version="SHA-512:c3a745abd9fd26899591f804f491c46c810211e144fcad728e404f171b25d4a2697034eb2224f8a810e1e1cbdc53f96d78bab806ba54d6666fbe89f6dcd58d55"/>
+        <VersionInfo resourceName="verify-api-key" version="SHA-512:f50bda3fb8004531dbaf802e042ee6575c40cec7a979962b81ec38c7de9f78de308e704faa3afa45d17fde1126c1f057a062b64f687c073478c70f0241e155e5"/>
+    </Policies>
+    <ProxyEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:cb7f31b6aaebe7328da69a6aea15f8a4f480cee00e6c90c558f80bb28b683b1d08f75860c61d52283e89fbaf66b13439ec6ac0cc0032ffbae5728757e4a76908"/>
+    </ProxyEndpoints>
+    <Resources>
+        <VersionInfo resourceName="jsc://setTarget.js" version="SHA-512:9af4ec0ba3a39193e03e1eae8e695503c785c130021a88377c9ed247a642484d970723faf7847d66f4251d277298ea0d5a20d41daf150cdb2e3f210ef35aabae"/>
+    </Resources>
+    <SharedFlows/>
+    <TargetEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:095c3da511c6148fe83534e055515f80d47846c106382825e31a7d441f3e5618ea93c2e2ae965d7464100df508721dd0ff9b4ef28e973a50afb7956a03f73797"/>
+    </TargetEndpoints>
+</Manifest>
